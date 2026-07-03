@@ -426,3 +426,59 @@ body {
   flex-wrap: wrap;
 }
 .site-footer__links a { color: #B9B4A4; text-decoration: none; }
+
+/* ==========================================================================
+   Legal pages (Impressum, Datenschutz, AGB, Widerruf)
+   ========================================================================== */
+.legal-header {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 0;
+}
+.legal-header__back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--oliva);
+  text-decoration: none;
+  font-weight: 600;
+}
+.legal-header__back:hover { text-decoration: underline; }
+
+.legal {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 24px 96px;
+}
+.legal__title {
+  font-weight: 600;
+  font-size: clamp(30px, 4vw, 40px);
+  color: var(--oliva);
+  margin: 0 0 8px;
+}
+.legal__stand {
+  font-size: 13px;
+  color: var(--salvia);
+  margin: 0 0 40px;
+}
+.legal-content h2 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 22px;
+  color: var(--oliva);
+  margin: 40px 0 12px;
+}
+.legal-content h2:first-child { margin-top: 0; }
+.legal-content p {
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 16px;
+}
+.legal-content ul {
+  margin: 0 0 16px;
+  padding-left: 20px;
+}
+.legal-content li { font-size: 16px; line-height: 1.7; margin-bottom: 4px; }
+.legal-content a { color: var(--terra); }
+.legal-content strong { color: var(--carbone); }
